@@ -1,0 +1,14 @@
+[project]
+name = "mlx-vllm"
+version = "0.1.0"
+description = "Add your description here"
+requires-python = ">=3.12"
+dependencies = [
+    "jupyter>=1.1.1",
+    "jupyterlab>=4.4.5",
+    "mlx>=0.27.1",
+    "mlx-lm>=0.26.2",
+    "notebook-intelligence>=2.2.8",
+    "transformers>=4.54.1",
+    "xxhash>=3.5.0",
+]
